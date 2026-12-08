@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "mszostok/codeowners-validator",
+    "synced_tag": "v0.7.4",
+    "synced_commit": "7f3f5e28c6d7b8dfae5731e54ce2272ca384592f",
+    "archived": false
+  }
+}
